@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Versões do RouterOS</title>
+    <meta name="description" content="Índice de todas as versões do RouterOS 6 e 7 com links diretos para os servidores oficiais da MikroTik. Mantido pela NOC Brasil Consultoria." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
+    </style>
+    <style>
+      :root {
+        --bg: #06182e;
+        --bg-deep: #04101f;
+        --panel: #0a2140;
+        --panel-2: #0d2a52;
+        --line: #1b3d68;
+        --line-soft: #14304f;
+        --ink: #eaf2fc;
+        --muted: #93a9c6;
+        --faint: #637b99;
+        --accent: #3aa7ff;
+        --accent-ink: #06263f;
+        --ok: #2fbf71;
+        --lt: #38b6c9;
+        --test: #f0a13c;
+        --dev: #b48ce8;
+        --danger-bg: #3d1216;
+        --danger-line: #8c2b32;
+        --danger-ink: #ffb9bd;
+        --radius: 12px;
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 340px, var(--bg-deep) 100%);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.45;
+      }
+      .wrap { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+
+      /* ---------- Cabeçalho ---------- */
+      header { padding: 34px 0 8px; }
+      .marca {
+        display: inline-flex; align-items: center; gap: 8px;
+        font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+        color: var(--accent); margin: 0 0 12px;
+      }
+      h1 { font-size: clamp(30px, 6vw, 46px); font-weight: 800; line-height: 1.05; margin: 0 0 12px; letter-spacing: -0.01em; }
+      h1 .ros { color: var(--accent); }
+      .subtitulo { font-size: clamp(15px, 2.6vw, 17px); color: var(--muted); max-width: 62ch; margin: 0; }
+      .subtitulo strong { color: var(--ink); font-weight: 600; }
+
+      /* ---------- Controles ---------- */
+      .controles {
+        position: sticky; top: 0; z-index: 20;
+        background: rgba(6, 20, 38, .92);
+        backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid var(--line-soft);
+        margin-top: 26px;
+      }
+      .controles .wrap { padding-top: 14px; padding-bottom: 14px; }
+      .linha-busca { display: flex; gap: 10px; align-items: stretch; }
+      .busca { position: relative; flex: 1 1 auto; }
+      .busca svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; color: var(--faint); pointer-events: none; }
+      .busca input {
+        width: 100%; height: 46px; padding: 0 14px 0 40px;
+        background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+        color: var(--ink); font: 500 16px "JetBrains Mono", ui-monospace, monospace;
+      }
+      .busca input::placeholder { color: var(--faint); font-family: "Archivo", sans-serif; font-size: 15px; }
+      .busca input:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+      .contador {
+        display: flex; align-items: center; white-space: nowrap;
+        font: 700 15px "JetBrains Mono", ui-monospace, monospace; color: var(--accent);
+        background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 0 14px;
+      }
+      .contador small { color: var(--muted); font-family: "Archivo", sans-serif; font-weight: 500; margin-left: 6px; }
+      .filtros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+      .campo label { display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); margin: 0 0 5px 2px; }
+      .campo select {
+        width: 100%; height: 44px; padding: 0 34px 0 12px;
+        background: var(--panel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%2393a9c6' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 12px center;
+        border: 1px solid var(--line); border-radius: 10px; color: var(--ink);
+        font: 600 15px "Archivo", sans-serif; appearance: none; -webkit-appearance: none; cursor: pointer;
+      }
+      .campo select:focus { outline: 2px solid var(--accent); border-color: var(--accent); }
+
+      /* ---------- Lista ---------- */
+      main { padding: 20px 0 8px; }
+      .item {
+        background: var(--panel); border: 1px solid var(--line-soft); border-radius: var(--radius);
+        padding: 14px 16px; margin-bottom: 10px;
+        display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px;
+      }
+      .item:hover { border-color: var(--line); }
+      .ident { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; min-width: 0; }
+      .versao { font: 700 24px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: -0.01em; }
+      .linha-tag { font: 700 11px "JetBrains Mono", monospace; color: var(--faint); border: 1px solid var(--line); border-radius: 6px; padding: 3px 6px; }
+      .selo {
+        font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+        border-radius: 999px; padding: 4px 10px; border: 1px solid transparent; white-space: nowrap;
+      }
+      .selo-stable { color: #7fe6ae; background: rgba(47,191,113,.13); border-color: rgba(47,191,113,.4); }
+      .selo-long-term { color: #8fe3ee; background: rgba(56,182,201,.13); border-color: rgba(56,182,201,.4); }
+      .selo-testing { color: #ffc98a; background: rgba(240,161,60,.13); border-color: rgba(240,161,60,.42); }
+      .selo-development { color: #d3b8f5; background: rgba(180,140,232,.14); border-color: rgba(180,140,232,.42); }
+      .selo-desconhecido { color: var(--muted); background: rgba(147,169,198,.1); border-color: var(--line); }
+      .data { color: var(--muted); font-size: 14.5px; white-space: nowrap; }
+      .data.sem-data { color: var(--faint); font-style: italic; font-size: 13.5px; }
+      .conferido { color: var(--ok); font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+      .downloads { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+      .btn-dl {
+        display: inline-flex; align-items: center; gap: 7px; min-height: 40px;
+        padding: 8px 13px; border-radius: 9px; text-decoration: none;
+        font-size: 13.5px; font-weight: 600; color: var(--ink);
+        background: var(--panel-2); border: 1px solid var(--line);
+      }
+      .btn-dl svg { width: 15px; height: 15px; flex: none; }
+      .btn-dl:hover { border-color: var(--accent); color: #fff; }
+      .btn-dl.principal { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+      .btn-dl.principal:hover { background: #5cb8ff; color: var(--accent-ink); }
+      .alerta {
+        flex-basis: 100%; display: flex; gap: 9px; align-items: flex-start;
+        background: var(--danger-bg); border: 1px solid var(--danger-line); border-radius: 9px;
+        padding: 9px 12px; color: var(--danger-ink); font-size: 13.5px; font-weight: 600;
+      }
+      .alerta svg { width: 16px; height: 16px; flex: none; margin-top: 1px; }
+
+      .vazio { text-align: center; padding: 44px 16px; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius); }
+      .vazio p { margin: 0 0 14px; }
+      .btn-limpar {
+        min-height: 42px; padding: 8px 18px; border-radius: 9px; cursor: pointer;
+        background: var(--panel-2); border: 1px solid var(--line); color: var(--ink); font: 600 14.5px "Archivo", sans-serif;
+      }
+      .btn-limpar:hover { border-color: var(--accent); }
+
+      .mais { text-align: center; padding: 16px 0 6px; }
+      .btn-mais {
+        min-height: 48px; padding: 10px 26px; border-radius: 11px; cursor: pointer;
+        background: var(--panel-2); border: 1px solid var(--line); color: var(--ink);
+        font: 700 15.5px "Archivo", sans-serif;
+      }
+      .btn-mais:hover { border-color: var(--accent); }
+      .mais p { color: var(--faint); font-size: 13.5px; margin: 10px 0 0; }
+
+      /* ---------- Rodapé ---------- */
+      footer { border-top: 1px solid var(--line-soft); margin-top: 30px; padding: 22px 0 30px; color: var(--muted); font-size: 14px; }
+      footer p { margin: 0 0 8px; max-width: 72ch; }
+      footer .credito { color: var(--ink); font-weight: 600; }
+      footer a { color: var(--accent); }
+
+      @media (max-width: 640px) {
+        header { padding-top: 24px; }
+        .linha-busca { flex-wrap: wrap; }
+        .contador { order: 2; flex: 1 1 100%; justify-content: center; height: 38px; }
+        .filtros { grid-template-columns: 1fr 1fr; }
+        .campo-arq { grid-column: 1 / -1; }
+        .item { padding: 13px 13px; }
+        .versao { font-size: 21px; }
+        .downloads { margin-left: 0; flex-basis: 100%; }
+        .btn-dl { flex: 1 1 auto; justify-content: center; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="wrap">
+      <p class="marca">NOC Brasil Consultoria</p>
+      <h1>Versões do <span class="ros">RouterOS</span></h1>
+      <p class="subtitulo">Índice da NOC Brasil Consultoria, <strong>todos os downloads são dos servidores oficiais da MikroTik</strong>; nenhum arquivo fica hospedado aqui. Escolha a arquitetura do seu equipamento, encontre a versão e baixe direto da fonte.</p>
+    </header>
+
+    <div class="controles">
+      <div class="wrap">
+        <div class="linha-busca">
+          <div class="busca">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+            <input id="busca" type="search" inputmode="search" autocomplete="off" placeholder="Buscar versão, ex.: 6.49, 7.24, 7.16…" aria-label="Buscar por número da versão" />
+          </div>
+          <div class="contador" id="contador" aria-live="polite"></div>
+        </div>
+        <div class="filtros">
+          <div class="campo">
+            <label for="f-linha">Linha</label>
+            <select id="f-linha">
+              <option value="">Todas</option>
+              <option value="7">RouterOS 7</option>
+              <option value="6">RouterOS 6</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="f-canal">Canal</label>
+            <select id="f-canal">
+              <option value="">Todos</option>
+              <option value="stable">Stable</option>
+              <option value="long-term">Long-term</option>
+              <option value="testing">Testing</option>
+              <option value="development">Development</option>
+            </select>
+          </div>
+          <div class="campo campo-arq">
+            <label for="f-arq">Arquitetura</label>
+            <select id="f-arq">
+              <option value="x86">x86</option>
+              <option value="mipsbe" selected>mipsbe</option>
+              <option value="mipsle">mipsle</option>
+              <option value="ppc">ppc</option>
+              <option value="tile">tile</option>
+              <option value="arm">arm</option>
+              <option value="arm64">arm64</option>
+              <option value="smips">smips</option>
+              <option value="mmips">mmips</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <main class="wrap">
+      <div id="lista" role="list"></div>
+      <div class="vazio" id="vazio" hidden>
+        <p>Nenhuma versão encontrada com esses critérios.</p>
+        <button class="btn-limpar" id="limpar" type="button">Limpar busca e filtros</button>
+      </div>
+      <div class="mais" id="bloco-mais" hidden>
+        <button class="btn-mais" id="mostrar-todas" type="button"></button>
+        <p id="mais-nota"></p>
+      </div>
+    </main>
+
+    <footer class="wrap">
+      <p>Nem toda versão saiu para todas as arquiteturas. Se um link retornar 404, aquela combinação não foi lançada.</p>
+      <p>Versões antigas podem ter vulnerabilidades críticas conhecidas. Os avisos aparecem em vermelho na lista. Nunca deixe um roteador com versão vulnerável exposto à internet.</p>
+      <p class="credito">Índice mantido pela NOC Brasil Consultoria (nocbrasil.net.br)</p>
+      <p>RouterOS é software da Mikrotīkls SIA. Este índice apenas organiza os links; os arquivos são baixados exclusivamente de download.mikrotik.com.</p>
+    </footer>
+
+    <script>
+      // Base de dados do índice (dados/versoes.json do projeto, gerado em 28/12/2026).
+      // Campos: v=versão, l=linha, c=canal, d=data ISO, a=alerta, k=link conferido no servidor oficial.
+      var VERSOES = [{"v":"7.26rc4","l":"7","c":"testing","d":"2026-12-23","a":null},{"v":"7.26rc2","l":"7","c":"testing","d":"2026-12-09","a":null},{"v":"7.26rc1","l":"7","c":"testing","d":"2026-12-07","a":null},{"v":"7.26beta8","l":"7","c":"development","d":"2026-11-27","a":null},{"v":"7.26beta7","l":"7","c":"development","d":"2026-11-23","a":null},{"v":"7.26beta5","l":"7","c":"development","d":"2026-11-02","a":null},{"v":"7.26beta4","l":"7","c":"development","d":"2026-10-28","a":null},{"v":"7.26beta3","l":"7","c":"development","d":"2026-10-19","a":null},{"v":"7.26beta1","l":"7","c":"development","d":"2026-10-05","a":null},{"v":"7.25.3","l":"7","c":"stable","d":"2026-12-09","a":null,"k":1},{"v":"7.25.2","l":"7","c":"stable","d":"2026-11-23","a":null},{"v":"7.25.1","l":"7","c":"stable","d":"2026-11-03","a":null},{"v":"7.25","l":"7","c":"stable","d":"2026-10-23","a":null},{"v":"7.25rc3","l":"7","c":"testing","d":"2026-10-21","a":null},{"v":"7.25rc2","l":"7","c":"testing","d":"2026-10-13","a":null},{"v":"7.25rc1","l":"7","c":"testing","d":"2026-10-02","a":null},{"v":"7.25beta5","l":"7","c":"development","d":"2026-09-18","a":null},{"v":"7.25beta4","l":"7","c":"development","d":"2026-09-15","a":null},{"v":"7.25beta3","l":"7","c":"development","d":"2026-09-03","a":null},{"v":"7.24.8","l":"7","c":"long-term","d":"2026-12-09","a":null},{"v":"7.24.7","l":"7","c":"long-term","d":"2026-11-23","a":null},{"v":"7.24.6","l":"7","c":"long-term","d":"2026-11-02","a":null},{"v":"7.24.5","l":"7","c":"stable","d":"2026-10-01","a":null},{"v":"7.24.4","l":"7","c":"stable","d":"2026-09-16","a":null},{"v":"7.24.3","l":"7","c":"stable","d":"2026-09-15","a":null},{"v":"7.24.2","l":"7","c":"stable","d":"2026-09-03","a":null},{"v":"7.24.1","l":"7","c":"stable","d":"2026-08-24","a":null},{"v":"7.24","l":"7","c":"stable","d":"2026-08-17","a":null},{"v":"7.24rc4","l":"7","c":"testing","d":"2026-08-12","a":null},{"v":"7.24rc3","l":"7","c":"testing","d":"2026-07-29","a":null},{"v":"7.24rc2","l":"7","c":"testing","d":"2026-07-13","a":null},{"v":"7.24rc1","l":"7","c":"testing","d":"2026-07-02","a":null},{"v":"7.24beta3","l":"7","c":"development","d":"2026-06-22","a":null},{"v":"7.24beta2","l":"7","c":"development","d":"2026-06-11","a":null},{"v":"7.24beta1","l":"7","c":"development","d":"2026-05-28","a":null},{"v":"7.23.8","l":"7","c":"long-term","d":"2026-10-09","a":null},{"v":"7.23.7","l":"7","c":"long-term","d":"2026-09-16","a":null},{"v":"7.23.6","l":"7","c":"long-term","d":"2026-09-15","a":null},{"v":"7.23.5","l":"7","c":"long-term","d":"2026-09-04","a":null},{"v":"7.23.4","l":"7","c":"long-term","d":"2026-09-03","a":null},{"v":"7.23.3","l":"7","c":"stable","d":"2026-07-30","a":null},{"v":"7.23.2","l":"7","c":"stable","d":"2026-07-03","a":null},{"v":"7.23.1","l":"7","c":"stable","d":"2026-06-03","a":null},{"v":"7.23","l":"7","c":"stable","d":"2026-05-25","a":null},{"v":"7.23rc4","l":"7","c":"testing","d":"2026-05-22","a":null},{"v":"7.23rc3","l":"7","c":"testing","d":"2026-05-06","a":null},{"v":"7.23rc2","l":"7","c":"testing","d":"2026-04-21","a":null},{"v":"7.23rc1","l":"7","c":"testing","d":"2026-04-14","a":null},{"v":"7.23beta5","l":"7","c":"development","d":"2026-04-01","a":null},{"v":"7.23beta4","l":"7","c":"development","d":"2026-03-25","a":null},{"v":"7.23beta2","l":"7","c":"development","d":"2026-03-16","a":null},{"v":"7.22.3","l":"7","c":"stable","d":"2026-05-08","a":null},{"v":"7.22.2","l":"7","c":"stable","d":"2026-04-23","a":null},{"v":"7.22.1","l":"7","c":"stable","d":"2026-03-24","a":null},{"v":"7.22","l":"7","c":"stable","d":"2026-03-09","a":null},{"v":"7.22rc4","l":"7","c":"testing","d":"2026-03-05","a":null},{"v":"7.22rc3","l":"7","c":"testing","d":"2026-02-27","a":null},{"v":"7.22rc2","l":"7","c":"testing","d":"2026-02-18","a":null},{"v":"7.22rc1","l":"7","c":"testing","d":"2026-02-06","a":null},{"v":"7.22beta6","l":"7","c":"development","d":"2026-01-28","a":null},{"v":"7.22beta5","l":"7","c":"development","d":"2026-01-21","a":null},{"v":"7.22beta3","l":"7","c":"development","d":"2026-01-15","a":null},{"v":"7.22beta1","l":"7","c":"development","d":"2026-01-07","a":null},{"v":"7.21.5","l":"7","c":"long-term","d":"2026-07-06","a":null},{"v":"7.21.4","l":"7","c":"long-term","d":"2026-04-21","a":null},{"v":"7.21.3","l":"7","c":"stable","d":"2026-02-12","a":null},{"v":"7.21.2","l":"7","c":"stable","d":"2026-01-29","a":null},{"v":"7.21.1","l":"7","c":"stable","d":"2026-01-19","a":null},{"v":"7.21","l":"7","c":"stable","d":"2026-01-13","a":null},{"v":"7.21rc6","l":"7","c":"testing","d":"2026-01-09","a":null},{"v":"7.21rc5","l":"7","c":"testing","d":"2026-01-06","a":null},{"v":"7.21rc4","l":"7","c":"testing","d":"2025-12-29","a":null},{"v":"7.21rc3","l":"7","c":"testing","d":"2025-12-22","a":null},{"v":"7.21rc2","l":"7","c":"testing","d":"2025-12-15","a":null},{"v":"7.21rc1","l":"7","c":"testing","d":"2025-12-03","a":null},{"v":"7.21beta11","l":"7","c":"development","d":"2025-11-26","a":null},{"v":"7.21beta9","l":"7","c":"development","d":"2025-11-25","a":null},{"v":"7.21beta8","l":"7","c":"testing","d":"2025-11-14","a":null},{"v":"7.21beta7","l":"7","c":"testing","d":"2025-11-10","a":null},{"v":"7.21beta5","l":"7","c":"testing","d":"2025-10-31","a":null},{"v":"7.21beta4","l":"7","c":"testing","d":"2025-10-29","a":null},{"v":"7.21beta3","l":"7","c":"testing","d":"2025-10-15","a":null},{"v":"7.21beta2","l":"7","c":"development","d":"2025-10-06","a":null},{"v":"7.20.8","l":"7","c":"long-term","d":"2026-02-02","a":null},{"v":"7.20.7","l":"7","c":"long-term","d":"2026-01-08","a":null},{"v":"7.20.6","l":"7","c":"stable","d":"2025-12-05","a":null},{"v":"7.20.5","l":"7","c":"stable","d":"2025-11-28","a":null},{"v":"7.20.4","l":"7","c":"stable","d":"2025-11-06","a":null},{"v":"7.20.3","l":"7","c":"stable","d":"2025-11-06","a":null},{"v":"7.20.2","l":"7","c":"stable","d":"2025-10-22","a":null},{"v":"7.20.1","l":"7","c":"stable","d":"2025-10-10","a":null},{"v":"7.20","l":"7","c":"stable","d":"2025-09-29","a":null},{"v":"7.20rc5","l":"7","c":"testing","d":"2025-09-26","a":null},{"v":"7.20rc4","l":"7","c":"testing","d":"2025-09-24","a":null},{"v":"7.20rc3","l":"7","c":"testing","d":"2025-09-17","a":null},{"v":"7.20rc2","l":"7","c":"testing","d":"2025-09-11","a":null},{"v":"7.20rc1","l":"7","c":"testing","d":"2025-08-28","a":null},{"v":"7.20beta9","l":"7","c":"development","d":"2025-08-21","a":null},{"v":"7.20beta8","l":"7","c":"development","d":"2025-08-15","a":null},{"v":"7.20beta7","l":"7","c":"development","d":"2025-07-30","a":null},{"v":"7.20beta6","l":"7","c":"testing","d":"2025-07-15","a":null},{"v":"7.20beta5","l":"7","c":"testing","d":"2025-07-04","a":null},{"v":"7.20beta4","l":"7","c":"development","d":"2025-06-13","a":null},{"v":"7.20beta2","l":"7","c":"testing","d":"2025-05-28","a":null},{"v":"7.19.6","l":"7","c":"stable","d":"2025-09-12","a":null},{"v":"7.19.5","l":"7","c":"stable","d":"2025-08-22","a":null},{"v":"7.19.4","l":"7","c":"stable","d":"2025-07-28","a":null},{"v":"7.19.3","l":"7","c":"stable","d":"2025-07-03","a":null},{"v":"7.19.2","l":"7","c":"stable","d":"2025-06-20","a":null},{"v":"7.19.1","l":"7","c":"stable","d":"2025-05-23","a":null},{"v":"7.19","l":"7","c":"stable","d":"2025-05-22","a":null},{"v":"7.19rc3","l":"7","c":"testing","d":"2025-05-21","a":null},{"v":"7.19rc2","l":"7","c":"testing","d":"2025-05-08","a":null},{"v":"7.19rc1","l":"7","c":"testing","d":"2025-04-29","a":null},{"v":"7.19beta8","l":"7","c":"testing","d":"2025-04-04","a":null},{"v":"7.19beta7","l":"7","c":"testing","d":"2025-04-01","a":null},{"v":"7.19beta6","l":"7","c":"testing","d":"2025-03-19","a":null},{"v":"7.19beta5","l":"7","c":"testing","d":"2025-03-13","a":null},{"v":"7.19beta4","l":"7","c":"testing","d":"2025-03-07","a":null},{"v":"7.19beta2","l":"7","c":"testing","d":"2025-02-28","a":null},{"v":"7.18.2","l":"7","c":"stable","d":"2025-03-12","a":null},{"v":"7.18.1","l":"7","c":"stable","d":"2025-03-03","a":null},{"v":"7.18","l":"7","c":"stable","d":"2025-02-24","a":null},{"v":"7.18rc2","l":"7","c":"testing","d":"2025-02-21","a":null},{"v":"7.18rc1","l":"7","c":"testing","d":"2025-02-18","a":null},{"v":"7.18beta6","l":"7","c":"testing","d":"2025-02-12","a":null},{"v":"7.18beta5","l":"7","c":"testing","d":"2025-02-07","a":null},{"v":"7.18beta4","l":"7","c":"testing","d":"2025-01-31","a":null},{"v":"7.18beta2","l":"7","c":"testing","d":"2025-01-21","a":null},{"v":"7.17.2","l":"7","c":"stable","d":"2025-02-06","a":null},{"v":"7.17.1","l":"7","c":"stable","d":"2025-01-31","a":null},{"v":"7.17","l":"7","c":"stable","d":"2025-01-16","a":null},{"v":"7.17rc8","l":"7","c":"testing","d":"2025-01-15","a":null},{"v":"7.17rc7","l":"7","c":"testing","d":"2025-01-10","a":null},{"v":"7.17rc6","l":"7","c":"testing","d":"2025-01-07","a":null},{"v":"7.17rc3","l":"7","c":"testing","d":"2024-12-10","a":null},{"v":"7.17rc2","l":"7","c":"testing","d":"2024-11-29","a":null},{"v":"7.17rc1","l":"7","c":"testing","d":"2024-11-22","a":null},{"v":"7.17beta6","l":"7","c":"testing","d":"2024-11-20","a":null},{"v":"7.17beta5","l":"7","c":"testing","d":"2024-11-14","a":null},{"v":"7.17beta4","l":"7","c":"testing","d":"2024-10-18","a":null},{"v":"7.17beta2","l":"7","c":"testing","d":"2024-09-27","a":null},{"v":"7.16.2","l":"7","c":"stable","d":"2024-11-26","a":null},{"v":"7.16.1","l":"7","c":"stable","d":"2024-10-10","a":null},{"v":"7.16","l":"7","c":"stable","d":"2024-09-20","a":null,"k":1},{"v":"7.16rc5","l":"7","c":"testing","d":"2024-09-23","a":null},{"v":"7.16rc4","l":"7","c":"testing","d":"2024-08-30","a":null},{"v":"7.16rc3","l":"7","c":"testing","d":"2024-08-28","a":null},{"v":"7.16rc2","l":"7","c":"testing","d":"2024-08-13","a":null},{"v":"7.16rc1","l":"7","c":"testing","d":"2024-08-06","a":null},{"v":"7.16beta7","l":"7","c":"testing","d":"2024-07-26","a":null},{"v":"7.16beta4","l":"7","c":"testing","d":"2024-07-03","a":null},{"v":"7.16beta3","l":"7","c":"testing","d":"2024-07-01","a":null},{"v":"7.16beta2","l":"7","c":"testing","d":"2024-06-13","a":null},{"v":"7.16beta1","l":"7","c":"testing","d":"2024-06-06","a":null},{"v":"7.15.3","l":"7","c":"stable","d":"2024-07-25","a":null},{"v":"7.15.2","l":"7","c":"stable","d":"2024-06-28","a":null},{"v":"7.15.1","l":"7","c":"stable","d":"2024-06-10","a":null},{"v":"7.15","l":"7","c":"stable","d":"2024-05-30","a":null},{"v":"7.15rc5","l":"7","c":"testing","d":"2024-05-28","a":null},{"v":"7.15rc4","l":"7","c":"testing","d":"2024-05-21","a":null},{"v":"7.15rc3","l":"7","c":"testing","d":"2024-05-14","a":null},{"v":"7.15rc2","l":"7","c":"testing","d":"2024-04-25","a":null},{"v":"7.15rc1","l":"7","c":"testing","d":"2024-04-19","a":null},{"v":"7.15beta9","l":"7","c":"testing","d":"2024-04-02","a":null},{"v":"7.15beta8","l":"7","c":"testing","d":"2024-03-25","a":null},{"v":"7.15beta6","l":"7","c":"testing","d":"2024-03-26","a":null},{"v":"7.15beta4","l":"7","c":"testing","d":"2024-03-04","a":null},{"v":"7.14.3","l":"7","c":"stable","d":"2024-04-19","a":null},{"v":"7.14.2","l":"7","c":"stable","d":"2024-03-27","a":null},{"v":"7.14.1","l":"7","c":"stable","d":"2024-03-25","a":null},{"v":"7.14","l":"7","c":"stable","d":"2024-03-25","a":null},{"v":"7.14rc4","l":"7","c":"testing","d":"2024-02-28","a":null},{"v":"7.14rc3","l":"7","c":"testing","d":"2024-02-27","a":null},{"v":"7.14rc2","l":"7","c":"testing","d":"2024-02-20","a":null},{"v":"7.14rc1","l":"7","c":"testing","d":"2024-02-09","a":null},{"v":"7.14beta10","l":"7","c":"testing","d":"2024-02-06","a":null},{"v":"7.14beta9","l":"7","c":"testing","d":"2024-02-01","a":null},{"v":"7.14beta8","l":"7","c":"testing","d":"2024-01-22","a":null},{"v":"7.14beta7","l":"7","c":"testing","d":"2024-01-15","a":null},{"v":"7.14beta6","l":"7","c":"testing","d":"2024-01-10","a":null},{"v":"7.14beta4","l":"7","c":"testing","d":"2023-12-29","a":null},{"v":"7.14beta3","l":"7","c":"testing","d":"2023-12-19","a":null},{"v":"7.13.5","l":"7","c":"stable","d":"2024-02-16","a":null},{"v":"7.13.4","l":"7","c":"stable","d":"2024-02-07","a":null},{"v":"7.13.3","l":"7","c":"stable","d":"2024-01-24","a":null},{"v":"7.13.2","l":"7","c":"stable","d":"2024-01-12","a":null},{"v":"7.13.1","l":"7","c":"stable","d":"2024-01-05","a":null},{"v":"7.13","l":"7","c":"stable","d":"2023-12-14","a":null},{"v":"7.13rc4","l":"7","c":"testing","d":"2023-12-12","a":null},{"v":"7.13rc3","l":"7","c":"testing","d":"2023-12-06","a":null},{"v":"7.13rc2","l":"7","c":"testing","d":"2023-11-30","a":null},{"v":"7.13beta3","l":"7","c":"testing","d":"2023-11-24","a":null},{"v":"7.13beta2","l":"7","c":"testing","d":"2023-11-14","a":null},{"v":"7.13beta1","l":"7","c":"testing","d":"2023-11-09","a":null},{"v":"7.12.2","l":"7","c":"stable","d":"2023-12-20","a":null},{"v":"7.12.1","l":"7","c":"stable","d":"2023-11-17","a":null},{"v":"7.12","l":"7","c":"stable","d":"2023-11-09","a":null},{"v":"7.12rc7","l":"7","c":"testing","d":"2023-11-08","a":null},{"v":"7.12rc6","l":"7","c":"testing","d":"2023-11-06","a":null},{"v":"7.12rc5","l":"7","c":"testing","d":"2023-11-02","a":null},{"v":"7.12rc4","l":"7","c":"testing","d":"2023-10-27","a":null},{"v":"7.12rc2","l":"7","c":"testing","d":"2023-10-16","a":null},{"v":"7.12rc1","l":"7","c":"testing","d":"2023-10-05","a":null},{"v":"7.12beta9","l":"7","c":"testing","d":"2023-09-25","a":null},{"v":"7.12beta7","l":"7","c":"testing","d":"2023-09-13","a":null},{"v":"7.12beta3","l":"7","c":"testing","d":"2023-08-24","a":null},{"v":"7.12beta1","l":"7","c":"testing","d":"2023-08-15","a":null},{"v":"7.11.3","l":"7","c":"stable","d":"2023-09-27","a":null},{"v":"7.11.2","l":"7","c":"stable","d":"2023-08-31","a":null},{"v":"7.11.1","l":"7","c":"stable","d":"2023-08-30","a":null},{"v":"7.11","l":"7","c":"stable","d":"2023-08-15","a":null},{"v":"7.11rc4","l":"7","c":"testing","d":"2023-08-11","a":null},{"v":"7.11rc3","l":"7","c":"testing","d":"2023-08-09","a":null},{"v":"7.11rc2","l":"7","c":"testing","d":"2023-08-03","a":null},{"v":"7.11rc1","l":"7","c":"testing","d":"2023-07-28","a":null},{"v":"7.11beta7","l":"7","c":"testing","d":"2023-07-24","a":null},{"v":"7.11beta6","l":"7","c":"testing","d":"2023-07-18","a":null},{"v":"7.11beta5","l":"7","c":"testing","d":"2023-07-17","a":null},{"v":"7.11beta4","l":"7","c":"testing","d":"2023-07-05","a":null},{"v":"7.11beta2","l":"7","c":"testing","d":"2023-06-21","a":null},{"v":"7.10.2","l":"7","c":"stable","d":"2023-07-12","a":null},{"v":"7.10.1","l":"7","c":"stable","d":"2023-06-27","a":null},{"v":"7.10","l":"7","c":"stable","d":"2023-06-15","a":null},{"v":"7.10rc6","l":"7","c":"testing","d":"2023-06-13","a":null},{"v":"7.10rc5","l":"7","c":"testing","d":"2023-06-08","a":null},{"v":"7.10rc4","l":"7","c":"testing","d":"2023-06-06","a":null},{"v":"7.10rc3","l":"7","c":"testing","d":"2023-06-02","a":null},{"v":"7.10rc1","l":"7","c":"testing","d":"2023-05-25","a":null},{"v":"7.10beta8","l":"7","c":"testing","d":"2023-05-22","a":null},{"v":"7.10beta5","l":"7","c":"testing","d":"2023-05-09","a":null},{"v":"7.9.2","l":"7","c":"stable","d":"2023-05-30","a":null},{"v":"7.9.1","l":"7","c":"stable","d":"2023-05-19","a":null},{"v":"7.9","l":"7","c":"stable","d":"2023-05-02","a":null},{"v":"7.9rc5","l":"7","c":"testing","d":"2023-04-28","a":null},{"v":"7.9rc4","l":"7","c":"testing","d":"2023-04-24","a":null},{"v":"7.9rc3","l":"7","c":"testing","d":"2023-04-12","a":null},{"v":"7.9rc2","l":"7","c":"testing","d":"2023-04-05","a":null},{"v":"7.9rc1","l":"7","c":"testing","d":"2023-03-30","a":null},{"v":"7.9beta4","l":"7","c":"testing","d":"2023-03-23","a":null},{"v":"7.8","l":"7","c":"stable","d":"2023-02-24","a":null},{"v":"7.8rc3","l":"7","c":"testing","d":"2023-02-20","a":null},{"v":"7.8rc2","l":"7","c":"testing","d":"2023-02-14","a":null},{"v":"7.8rc1","l":"7","c":"testing","d":"2023-02-08","a":null},{"v":"7.8beta3","l":"7","c":"testing","d":"2023-02-01","a":null},{"v":"7.8beta2","l":"7","c":"testing","d":"2023-01-20","a":null},{"v":"7.7","l":"7","c":"stable","d":"2023-01-12","a":null},{"v":"7.7rc5","l":"7","c":"testing","d":"2023-01-11","a":null},{"v":"7.7rc4","l":"7","c":"testing","d":"2023-01-03","a":null},{"v":"7.7rc3","l":"7","c":"testing","d":"2022-12-21","a":null},{"v":"7.7rc2","l":"7","c":"testing","d":"2022-12-16","a":null},{"v":"7.7rc1","l":"7","c":"testing","d":"2022-12-08","a":null},{"v":"7.7beta9","l":"7","c":"testing","d":"2022-11-30","a":null},{"v":"7.7beta8","l":"7","c":"testing","d":"2022-11-23","a":null},{"v":"7.7beta6","l":"7","c":"testing","d":"2022-11-04","a":null},{"v":"7.7beta4","l":"7","c":"testing","d":"2022-10-27","a":null},{"v":"7.7beta3","l":"7","c":"testing","d":"2022-10-26","a":null},{"v":"7.6","l":"7","c":"stable","d":"2022-10-17","a":null},{"v":"7.6rc3","l":"7","c":"testing","d":"2022-10-14","a":null},{"v":"7.6rc2","l":"7","c":"testing","d":"2022-10-11","a":null},{"v":"7.6rc1","l":"7","c":"testing","d":"2022-10-04","a":null},{"v":"7.6beta10","l":"7","c":"testing","d":"2022-09-29","a":null},{"v":"7.6beta8","l":"7","c":"testing","d":"2022-09-21","a":null},{"v":"7.6beta7","l":"7","c":"testing","d":"2022-09-16","a":null},{"v":"7.6beta6","l":"7","c":"testing","d":"2022-09-07","a":null},{"v":"7.6beta4","l":"7","c":"testing","d":"2022-09-01","a":null},{"v":"7.5","l":"7","c":"stable","d":"2022-08-30","a":null},{"v":"7.5rc2","l":"7","c":"testing","d":"2022-08-25","a":null},{"v":"7.5rc1","l":"7","c":"testing","d":"2022-08-19","a":null},{"v":"7.5beta11","l":"7","c":"testing","d":"2022-08-17","a":null},{"v":"7.5beta8","l":"7","c":"testing","d":"2022-08-09","a":null},{"v":"7.5beta5","l":"7","c":"testing","d":"2022-07-28","a":null},{"v":"7.5beta4","l":"7","c":"testing","d":"2022-07-22","a":null},{"v":"7.4.1","l":"7","c":"stable","d":"2022-08-04","a":null},{"v":"7.4","l":"7","c":"stable","d":"2022-07-19","a":null},{"v":"7.4rc2","l":"7","c":"testing","d":"2022-07-07","a":null},{"v":"7.4rc1","l":"7","c":"testing","d":"2022-07-01","a":null},{"v":"7.4beta5","l":"7","c":"testing","d":"2022-06-27","a":null},{"v":"7.4beta4","l":"7","c":"testing","d":"2022-06-15","a":null},{"v":"7.4beta2","l":"7","c":"testing","d":"2022-06-07","a":null},{"v":"7.3.1","l":"7","c":"stable","d":"2022-06-09","a":null},{"v":"7.3","l":"7","c":"stable","d":"2022-06-06","a":null},{"v":"7.3rc2","l":"7","c":"testing","d":"2022-06-02","a":null},{"v":"7.3rc1","l":"7","c":"testing","d":"2022-05-27","a":null},{"v":"7.3beta40","l":"7","c":"testing","d":"2022-05-11","a":null},{"v":"7.3beta37","l":"7","c":"testing","d":"2022-04-25","a":null},{"v":"7.3beta34","l":"7","c":"testing","d":"2022-04-20","a":null},{"v":"7.3beta33","l":"7","c":"testing","d":"2022-04-11","a":null},{"v":"7.2.3","l":"7","c":"stable","d":"2022-05-02","a":null},{"v":"7.2.2","l":"7","c":"stable","d":"2022-04-28","a":null},{"v":"7.2.1","l":"7","c":"stable","d":"2022-04-06","a":null},{"v":"7.2","l":"7","c":"stable","d":"2022-03-31","a":null},{"v":"7.2rc7","l":"7","c":"testing","d":"2022-03-30","a":null},{"v":"7.2rc6","l":"7","c":"testing","d":"2022-03-30","a":null},{"v":"7.2rc5","l":"7","c":"testing","d":"2022-03-23","a":null},{"v":"7.2rc4","l":"7","c":"testing","d":"2022-02-22","a":null},{"v":"7.2rc3","l":"7","c":"testing","d":"2022-01-28","a":null},{"v":"7.2rc2","l":"7","c":"testing","d":"2022-01-28","a":null},{"v":"7.2rc1","l":"7","c":"testing","d":"2021-12-17","a":null},{"v":"7.1.5","l":"7","c":"stable","d":"2022-03-22","a":null},{"v":"7.1.4","l":"7","c":"stable","d":"2022-03-21","a":null},{"v":"7.1.3","l":"7","c":"stable","d":"2022-02-11","a":null},{"v":"7.1.2","l":"7","c":"stable","d":"2022-02-03","a":null},{"v":"7.1.1","l":"7","c":"stable","d":"2021-12-21","a":null},{"v":"7.1","l":"7","c":"stable","d":"2021-12-01","a":null},{"v":"7.1rc7","l":"7","c":"development","d":"2021-11-25","a":null},{"v":"7.1rc6","l":"7","c":"development","d":"2021-11-04","a":null},{"v":"7.1rc5","l":"7","c":"development","d":"2021-10-25","a":null},{"v":"7.1rc4","l":"7","c":"development","d":"2021-09-20","a":null},{"v":"7.1rc3","l":"7","c":"development","d":"2021-09-08","a":null},{"v":"7.1rc2","l":"7","c":"development","d":"2021-08-31","a":null},{"v":"7.1rc1","l":"7","c":"development","d":"2021-08-19","a":null},{"v":"7.1beta6","l":"7","c":"development","d":"2021-05-18","a":null},{"v":"7.1beta5","l":"7","c":"development","d":"2021-03-16","a":null},{"v":"7.1beta4","l":"7","c":"development","d":"2021-02-03","a":null},{"v":"7.1beta3","l":"7","c":"development","d":"2020-12-02","a":null},{"v":"7.1beta2","l":"7","c":"development","d":"2020-08-21","a":null},{"v":"7.1beta1","l":"7","c":"development","d":"2020-07-21","a":null},{"v":"7.0.9","l":"7","c":"development","d":"2021-10-28","a":null},{"v":"7.0beta8","l":"7","c":"development","d":"2020-06-04","a":null},{"v":"7.0beta7","l":"7","c":"development","d":"2020-06-03","a":null},{"v":"6.49.24","l":"6","c":"long-term","d":"2026-12-09","a":null,"k":1},{"v":"6.49.23","l":"6","c":"long-term","d":"2026-10-09","a":null},{"v":"6.49.22","l":"6","c":"long-term","d":"2026-09-21","a":null},{"v":"6.49.21","l":"6","c":"long-term","d":"2026-09-03","a":null},{"v":"6.49.20","l":"6","c":"long-term","d":"2026-07-06","a":null},{"v":"6.49.19","l":"6","c":"long-term","d":"2025-07-07","a":null},{"v":"6.49.18","l":"6","c":"long-term","d":"2025-02-06","a":null},{"v":"6.49.17","l":"6","c":"stable","d":"2024-08-08","a":null},{"v":"6.49.16","l":"6","c":"stable","d":"2024-08-08","a":null},{"v":"6.49.15","l":"6","c":"stable","d":"2024-04-25","a":null},{"v":"6.49.14","l":"6","c":"stable","d":"2024-04-04","a":null},{"v":"6.49.13","l":"6","c":"long-term","d":"2024-04-04","a":null},{"v":"6.49.12","l":"6","c":"stable","d":"2024-01-22","a":null},{"v":"6.49.11","l":"6","c":"stable","d":"2023-12-08","a":null},{"v":"6.49.10","l":"6","c":"long-term","d":"2023-09-15","a":null},{"v":"6.49.9","l":"6","c":null,"d":"2023-08-25","a":null},{"v":"6.49.8","l":"6","c":null,"d":"2023-07-20","a":null},{"v":"6.49.7","l":"6","c":"long-term","d":null,"a":null},{"v":"6.49.6","l":"6","c":null,"d":null,"a":null},{"v":"6.49.5","l":"6","c":null,"d":null,"a":null},{"v":"6.49.4","l":"6","c":null,"d":null,"a":null},{"v":"6.49.3","l":"6","c":null,"d":null,"a":null},{"v":"6.49.2","l":"6","c":null,"d":null,"a":null},{"v":"6.49.1","l":"6","c":null,"d":null,"a":null},{"v":"6.49","l":"6","c":"stable","d":"2021-10-06","a":null},{"v":"6.49beta22","l":"6","c":"testing","d":"2021-03-08","a":null},{"v":"6.48.7","l":"6","c":null,"d":"2023-05-23","a":null},{"v":"6.48.6","l":"6","c":null,"d":null,"a":null},{"v":"6.48.5","l":"6","c":"long-term","d":null,"a":null},{"v":"6.48.4","l":"6","c":null,"d":null,"a":null},{"v":"6.48.3","l":"6","c":null,"d":null,"a":null},{"v":"6.48.2","l":"6","c":null,"d":null,"a":null},{"v":"6.48.1","l":"6","c":null,"d":null,"a":null},{"v":"6.48","l":"6","c":null,"d":null,"a":null},{"v":"6.47.10","l":"6","c":null,"d":null,"a":null},{"v":"6.47.9","l":"6","c":"long-term","d":null,"a":null},{"v":"6.47.8","l":"6","c":null,"d":null,"a":null},{"v":"6.47.7","l":"6","c":null,"d":null,"a":null},{"v":"6.47.6","l":"6","c":null,"d":null,"a":null},{"v":"6.47.5","l":"6","c":null,"d":null,"a":null},{"v":"6.47.4","l":"6","c":null,"d":null,"a":null},{"v":"6.47.3","l":"6","c":null,"d":null,"a":null},{"v":"6.47.2","l":"6","c":null,"d":null,"a":null},{"v":"6.47.1","l":"6","c":null,"d":null,"a":null},{"v":"6.47","l":"6","c":null,"d":null,"a":null},{"v":"6.46.8","l":"6","c":null,"d":null,"a":null},{"v":"6.46.7","l":"6","c":"long-term","d":null,"a":null},{"v":"6.46.6","l":"6","c":null,"d":null,"a":null},{"v":"6.45.9","l":"6","c":null,"d":null,"a":null},{"v":"6.45.8","l":"6","c":"long-term","d":null,"a":null},{"v":"6.44.5","l":"6","c":"long-term","d":null,"a":null},{"v":"6.43.13","l":"6","c":"long-term","d":null,"a":null},{"v":"6.42.9","l":"6","c":"long-term","d":null,"a":null,"k":1},{"v":"6.40.6","l":"6","c":"long-term","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."},{"v":"6.39.3","l":"6","c":"long-term","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."},{"v":"6.38.7","l":"6","c":"long-term","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."},{"v":"6.37.4","l":"6","c":"long-term","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."},{"v":"6.34.5","l":"6","c":"long-term","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."},{"v":"6.32.3","l":"6","c":"long-term","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."},{"v":"6.30.1","l":"6","c":"long-term","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."},{"v":"6.0","l":"6","c":"stable","d":null,"a":"Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet.","k":1}];
+
+      var LIMITE = 60;
+      var mostrarTodas = false;
+
+      var elBusca = document.getElementById('busca');
+      var elLinha = document.getElementById('f-linha');
+      var elCanal = document.getElementById('f-canal');
+      var elArq = document.getElementById('f-arq');
+      var elLista = document.getElementById('lista');
+      var elContador = document.getElementById('contador');
+      var elVazio = document.getElementById('vazio');
+      var elMais = document.getElementById('bloco-mais');
+      var elBtnMais = document.getElementById('mostrar-todas');
+      var elMaisNota = document.getElementById('mais-nota');
+
+      var ICONE_DL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 21h16"/></svg>';
+      var ICONE_ALERTA = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>';
+
+      var NOMES_CANAL = {
+        'stable': 'Stable',
+        'long-term': 'Long-term',
+        'testing': 'Testing',
+        'development': 'Development'
+      };
+
+      function urlNPK(v, linha, arq) {
+        var base = 'https://download.mikrotik.com/routeros/' + v + '/';
+        if (linha === '7') {
+          return arq === 'x86' ? base + 'routeros-' + v + '.npk'
+                               : base + 'routeros-' + v + '-' + arq + '.npk';
+        }
+        return base + 'routeros-' + arq + '-' + v + '.npk';
+      }
+      function urlZIP(v, arq) {
+        return 'https://download.mikrotik.com/routeros/' + v + '/all_packages-' + arq + '-' + v + '.zip';
+      }
+      function urlNetinstall(v) {
+        return 'https://download.mikrotik.com/routeros/' + v + '/netinstall-' + v + '.zip';
+      }
+      function dataBR(iso) {
+        if (!iso) return null;
+        var p = iso.split('-');
+        return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : iso;
+      }
+      function esc(s) {
+        return String(s).replace(/[&<>"']/g, function (ch) {
+          return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+        });
+      }
+
+      function montarItem(item, arq) {
+        var v = item.v;
+        var canal = item.c ? NOMES_CANAL[item.c] || item.c : null;
+        var classeCanal = item.c ? 'selo-' + item.c : 'selo-desconhecido';
+        var data = dataBR(item.d);
+        var html = '<article class="item" role="listitem">';
+        html += '<div class="ident">';
+        html += '<span class="versao">' + esc(v) + '</span>';
+        html += '<span class="linha-tag">LINHA ' + esc(item.l) + '</span>';
+        html += '<span class="selo ' + classeCanal + '">' + esc(canal || 'canal não informado') + '</span>';
+        html += data
+          ? '<span class="data">' + data + '</span>'
+          : '<span class="data sem-data">data não confirmada</span>';
+        if (item.k) html += '<span class="conferido">✓ link conferido</span>';
+        html += '</div>';
+        html += '<div class="downloads">';
+        html += '<a class="btn-dl principal" target="_blank" rel="noopener" href="' + urlNPK(v, item.l, arq) + '">' + ICONE_DL + 'Pacote NPK</a>';
+        html += '<a class="btn-dl" target="_blank" rel="noopener" href="' + urlZIP(v, arq) + '">' + ICONE_DL + 'Todos os pacotes (ZIP)</a>';
+        html += '<a class="btn-dl" target="_blank" rel="noopener" href="' + urlNetinstall(v) + '">' + ICONE_DL + 'Netinstall</a>';
+        html += '</div>';
+        if (item.a) {
+          html += '<div class="alerta">' + ICONE_ALERTA + '<span>' + esc(item.a) + '</span></div>';
+        }
+        html += '</article>';
+        return html;
+      }
+
+      function filtrar() {
+        var q = elBusca.value.trim().toLowerCase();
+        var linha = elLinha.value;
+        var canal = elCanal.value;
+        return VERSOES.filter(function (item) {
+          if (q && item.v.toLowerCase().indexOf(q) === -1) return false;
+          if (linha && item.l !== linha) return false;
+          if (canal && item.c !== canal) return false;
+          return true;
+        });
+      }
+
+      function render() {
+        var arq = elArq.value;
+        var resultados = filtrar();
+        var total = resultados.length;
+
+        elContador.innerHTML = total + '<small>' + (total === 1 ? 'versão' : 'versões') +
+          (total !== VERSOES.length ? ' de ' + VERSOES.length : '') + '</small>';
+
+        var visiveis = mostrarTodas ? resultados : resultados.slice(0, LIMITE);
+        var partes = [];
+        for (var i = 0; i < visiveis.length; i++) partes.push(montarItem(visiveis[i], arq));
+        elLista.innerHTML = partes.join('');
+
+        elVazio.hidden = total !== 0;
+        if (total > visiveis.length) {
+          elMais.hidden = false;
+          elBtnMais.textContent = 'Mostrar todas as ' + total + ' versões';
+          elMaisNota.textContent = 'Exibindo as ' + visiveis.length + ' mais recentes.';
+        } else {
+          elMais.hidden = true;
+        }
+      }
+
+      function aoMudarFiltro() { mostrarTodas = false; render(); }
+      elBusca.addEventListener('input', aoMudarFiltro);
+      elLinha.addEventListener('change', aoMudarFiltro);
+      elCanal.addEventListener('change', aoMudarFiltro);
+      elArq.addEventListener('change', function () { render(); });
+      elBtnMais.addEventListener('click', function () { mostrarTodas = true; render(); });
+      document.getElementById('limpar').addEventListener('click', function () {
+        elBusca.value = ''; elLinha.value = ''; elCanal.value = '';
+        mostrarTodas = false; render(); elBusca.focus();
+      });
+
+      render();
+    </script>
+  </body>
+</html>

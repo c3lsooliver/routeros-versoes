@@ -1,0 +1,2696 @@
+{
+ "gerado_em": "2026-12-28",
+ "fonte": "Lista de versoes: mikrotikdojo.com/en/tools/routeros-archive (369 versoes, extraida em 28/12/2026) cruzada com mikrotik.com/download/archive e forum oficial; links sempre oficiais de download.mikrotik.com. Datas repetidas de 15/02/2023 no bloco antigo da linha 6 foram descartadas por serem artefato da fonte.",
+ "arquiteturas": [
+  "x86",
+  "mipsbe",
+  "mipsle",
+  "ppc",
+  "tile",
+  "arm",
+  "arm64",
+  "smips",
+  "mmips"
+ ],
+ "versoes": [
+  {
+   "versao": "7.26rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-12-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.26rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-12-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.26rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-12-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.26beta8",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-11-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.26beta7",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-11-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.26beta5",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-11-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.26beta4",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-10-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.26beta3",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-10-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.26beta1",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-10-05",
+   "alerta": null
+  },
+  {
+   "versao": "7.25.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-12-09",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "7.25.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-11-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.25.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-11-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.25",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-10-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.25rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-10-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.25rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-10-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.25rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-10-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.25beta5",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-09-18",
+   "alerta": null
+  },
+  {
+   "versao": "7.25beta4",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-09-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.25beta3",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-09-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.8",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-12-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.7",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-11-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.6",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-11-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.5",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-10-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.4",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-09-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-09-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-09-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.24.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-08-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.24",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-08-17",
+   "alerta": null
+  },
+  {
+   "versao": "7.24rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-08-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.24rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-07-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.24rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-07-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.24rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-07-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.24beta3",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-06-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.24beta2",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-06-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.24beta1",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-05-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.8",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-10-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.7",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-09-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.6",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-09-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.5",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-09-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.4",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-09-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-07-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-07-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.23.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-06-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.23",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-05-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.23rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-05-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.23rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-05-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.23rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-04-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.23rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-04-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.23beta5",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-04-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.23beta4",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-03-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.23beta2",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-03-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.22.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-05-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.22.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-04-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.22.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-03-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.22",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-03-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.22rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-03-05",
+   "alerta": null
+  },
+  {
+   "versao": "7.22rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-02-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.22rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-02-18",
+   "alerta": null
+  },
+  {
+   "versao": "7.22rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-02-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.22beta6",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-01-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.22beta5",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-01-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.22beta3",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-01-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.22beta1",
+   "linha": "7",
+   "canal": "development",
+   "data": "2026-01-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.21.5",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-07-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.21.4",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-04-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.21.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-02-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.21.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-01-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.21.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-01-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.21",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2026-01-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.21rc6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-01-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.21rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2026-01-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.21rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-12-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.21rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-12-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.21rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-12-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.21rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-12-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta11",
+   "linha": "7",
+   "canal": "development",
+   "data": "2025-11-26",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta9",
+   "linha": "7",
+   "canal": "development",
+   "data": "2025-11-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-11-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-11-10",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-10-31",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-10-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-10-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.21beta2",
+   "linha": "7",
+   "canal": "development",
+   "data": "2025-10-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.8",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-02-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.7",
+   "linha": "7",
+   "canal": "long-term",
+   "data": "2026-01-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.6",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-12-05",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.5",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-11-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.4",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-11-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-11-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-10-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.20.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-10-10",
+   "alerta": null
+  },
+  {
+   "versao": "7.20",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-09-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.20rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-09-26",
+   "alerta": null
+  },
+  {
+   "versao": "7.20rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-09-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.20rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-09-17",
+   "alerta": null
+  },
+  {
+   "versao": "7.20rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-09-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.20rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-08-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.20beta9",
+   "linha": "7",
+   "canal": "development",
+   "data": "2025-08-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.20beta8",
+   "linha": "7",
+   "canal": "development",
+   "data": "2025-08-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.20beta7",
+   "linha": "7",
+   "canal": "development",
+   "data": "2025-07-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.20beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-07-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.20beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-07-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.20beta4",
+   "linha": "7",
+   "canal": "development",
+   "data": "2025-06-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.20beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-05-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.19.6",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-09-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.19.5",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-08-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.19.4",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-07-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.19.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-07-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.19.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-06-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.19.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-05-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.19",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-05-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.19rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-05-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.19rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-05-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.19rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-04-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.19beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-04-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.19beta7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-04-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.19beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-03-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.19beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-03-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.19beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-03-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.19beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-02-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.18.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-03-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.18.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-03-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.18",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-02-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.18rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-02-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.18rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-02-18",
+   "alerta": null
+  },
+  {
+   "versao": "7.18beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-02-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.18beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-02-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.18beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-01-31",
+   "alerta": null
+  },
+  {
+   "versao": "7.18beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-01-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.17.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-02-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.17.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-01-31",
+   "alerta": null
+  },
+  {
+   "versao": "7.17",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2025-01-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.17rc8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-01-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.17rc7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-01-10",
+   "alerta": null
+  },
+  {
+   "versao": "7.17rc6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2025-01-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.17rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-12-10",
+   "alerta": null
+  },
+  {
+   "versao": "7.17rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-11-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.17rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-11-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.17beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-11-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.17beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-11-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.17beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-10-18",
+   "alerta": null
+  },
+  {
+   "versao": "7.17beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-09-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.16.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-11-26",
+   "alerta": null
+  },
+  {
+   "versao": "7.16.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-10-10",
+   "alerta": null
+  },
+  {
+   "versao": "7.16",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-09-20",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "7.16rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-09-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.16rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-08-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.16rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-08-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.16rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-08-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.16rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-08-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.16beta7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-07-26",
+   "alerta": null
+  },
+  {
+   "versao": "7.16beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-07-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.16beta3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-07-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.16beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-06-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.16beta1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-06-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.15.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-07-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.15.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-06-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.15.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-06-10",
+   "alerta": null
+  },
+  {
+   "versao": "7.15",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-05-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.15rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-05-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.15rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-05-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.15rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-05-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.15rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-04-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.15rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-04-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.15beta9",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-04-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.15beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-03-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.15beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-03-26",
+   "alerta": null
+  },
+  {
+   "versao": "7.15beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-03-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.14.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-04-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.14.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-03-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.14.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-03-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.14",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-03-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.14rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-02-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.14rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-02-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.14rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-02-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.14rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-02-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.14beta10",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-02-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.14beta9",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-02-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.14beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-01-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.14beta7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-01-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.14beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2024-01-10",
+   "alerta": null
+  },
+  {
+   "versao": "7.14beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-12-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.14beta3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-12-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.13.5",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-02-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.13.4",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-02-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.13.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-01-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.13.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-01-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.13.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2024-01-05",
+   "alerta": null
+  },
+  {
+   "versao": "7.13",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-12-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.13rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-12-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.13rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-12-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.13rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-11-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.13beta3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-11-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.13beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-11-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.13beta1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-11-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.12.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-12-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.12.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-11-17",
+   "alerta": null
+  },
+  {
+   "versao": "7.12",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-11-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.12rc7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-11-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.12rc6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-11-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.12rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-11-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.12rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-10-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.12rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-10-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.12rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-10-05",
+   "alerta": null
+  },
+  {
+   "versao": "7.12beta9",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-09-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.12beta7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-09-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.12beta3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-08-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.12beta1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-08-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.11.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-09-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.11.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-08-31",
+   "alerta": null
+  },
+  {
+   "versao": "7.11.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-08-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.11",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-08-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.11rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-08-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.11rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-08-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.11rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-08-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.11rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-07-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.11beta7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-07-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.11beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-07-18",
+   "alerta": null
+  },
+  {
+   "versao": "7.11beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-07-17",
+   "alerta": null
+  },
+  {
+   "versao": "7.11beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-07-05",
+   "alerta": null
+  },
+  {
+   "versao": "7.11beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-06-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.10.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-07-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.10.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-06-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.10",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-06-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.10rc6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-06-13",
+   "alerta": null
+  },
+  {
+   "versao": "7.10rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-06-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.10rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-06-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.10rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-06-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.10rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-05-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.10beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-05-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.10beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-05-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.9.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-05-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.9.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-05-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.9",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-05-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.9rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-04-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.9rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-04-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.9rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-04-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.9rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-04-05",
+   "alerta": null
+  },
+  {
+   "versao": "7.9rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-03-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.9beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-03-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.8",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-02-24",
+   "alerta": null
+  },
+  {
+   "versao": "7.8rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-02-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.8rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-02-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.8rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-02-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.8beta3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-02-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.8beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-01-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.7",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2023-01-12",
+   "alerta": null
+  },
+  {
+   "versao": "7.7rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-01-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.7rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2023-01-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.7rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-12-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.7rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-12-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.7rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-12-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.7beta9",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-11-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.7beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-11-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.7beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-11-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.7beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-10-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.7beta3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-10-26",
+   "alerta": null
+  },
+  {
+   "versao": "7.6",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-10-17",
+   "alerta": null
+  },
+  {
+   "versao": "7.6rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-10-14",
+   "alerta": null
+  },
+  {
+   "versao": "7.6rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-10-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.6rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-10-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.6beta10",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-09-29",
+   "alerta": null
+  },
+  {
+   "versao": "7.6beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-09-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.6beta7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-09-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.6beta6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-09-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.6beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-09-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.5",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-08-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.5rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-08-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.5rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-08-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.5beta11",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-08-17",
+   "alerta": null
+  },
+  {
+   "versao": "7.5beta8",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-08-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.5beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-07-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.5beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-07-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.4.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-08-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.4",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-07-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.4rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-07-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.4rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-07-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.4beta5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-06-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.4beta4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-06-15",
+   "alerta": null
+  },
+  {
+   "versao": "7.4beta2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-06-07",
+   "alerta": null
+  },
+  {
+   "versao": "7.3.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-06-09",
+   "alerta": null
+  },
+  {
+   "versao": "7.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-06-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.3rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-06-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.3rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-05-27",
+   "alerta": null
+  },
+  {
+   "versao": "7.3beta40",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-05-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.3beta37",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-04-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.3beta34",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-04-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.3beta33",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-04-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.2.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-05-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.2.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-04-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.2.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-04-06",
+   "alerta": null
+  },
+  {
+   "versao": "7.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-03-31",
+   "alerta": null
+  },
+  {
+   "versao": "7.2rc7",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-03-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.2rc6",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-03-30",
+   "alerta": null
+  },
+  {
+   "versao": "7.2rc5",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-03-23",
+   "alerta": null
+  },
+  {
+   "versao": "7.2rc4",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-02-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.2rc3",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-01-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.2rc2",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2022-01-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.2rc1",
+   "linha": "7",
+   "canal": "testing",
+   "data": "2021-12-17",
+   "alerta": null
+  },
+  {
+   "versao": "7.1.5",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-03-22",
+   "alerta": null
+  },
+  {
+   "versao": "7.1.4",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-03-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.1.3",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-02-11",
+   "alerta": null
+  },
+  {
+   "versao": "7.1.2",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2022-02-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.1.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2021-12-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.1",
+   "linha": "7",
+   "canal": "stable",
+   "data": "2021-12-01",
+   "alerta": null
+  },
+  {
+   "versao": "7.1rc7",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-11-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.1rc6",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-11-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.1rc5",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-10-25",
+   "alerta": null
+  },
+  {
+   "versao": "7.1rc4",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-09-20",
+   "alerta": null
+  },
+  {
+   "versao": "7.1rc3",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-09-08",
+   "alerta": null
+  },
+  {
+   "versao": "7.1rc2",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-08-31",
+   "alerta": null
+  },
+  {
+   "versao": "7.1rc1",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-08-19",
+   "alerta": null
+  },
+  {
+   "versao": "7.1beta6",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-05-18",
+   "alerta": null
+  },
+  {
+   "versao": "7.1beta5",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-03-16",
+   "alerta": null
+  },
+  {
+   "versao": "7.1beta4",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-02-03",
+   "alerta": null
+  },
+  {
+   "versao": "7.1beta3",
+   "linha": "7",
+   "canal": "development",
+   "data": "2020-12-02",
+   "alerta": null
+  },
+  {
+   "versao": "7.1beta2",
+   "linha": "7",
+   "canal": "development",
+   "data": "2020-08-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.1beta1",
+   "linha": "7",
+   "canal": "development",
+   "data": "2020-07-21",
+   "alerta": null
+  },
+  {
+   "versao": "7.0.9",
+   "linha": "7",
+   "canal": "development",
+   "data": "2021-10-28",
+   "alerta": null
+  },
+  {
+   "versao": "7.0beta8",
+   "linha": "7",
+   "canal": "development",
+   "data": "2020-06-04",
+   "alerta": null
+  },
+  {
+   "versao": "7.0beta7",
+   "linha": "7",
+   "canal": "development",
+   "data": "2020-06-03",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.24",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2026-12-09",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.49.23",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2026-10-09",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.22",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2026-09-21",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.21",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2026-09-03",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.20",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2026-07-06",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.19",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2025-07-07",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.18",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2025-02-06",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.17",
+   "linha": "6",
+   "canal": "stable",
+   "data": "2024-08-08",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.16",
+   "linha": "6",
+   "canal": "stable",
+   "data": "2024-08-08",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.15",
+   "linha": "6",
+   "canal": "stable",
+   "data": "2024-04-25",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.14",
+   "linha": "6",
+   "canal": "stable",
+   "data": "2024-04-04",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.13",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2024-04-04",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.12",
+   "linha": "6",
+   "canal": "stable",
+   "data": "2024-01-22",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.11",
+   "linha": "6",
+   "canal": "stable",
+   "data": "2023-12-08",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.10",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2023-09-15",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.9",
+   "linha": "6",
+   "canal": null,
+   "data": "2023-08-25",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.8",
+   "linha": "6",
+   "canal": null,
+   "data": "2023-07-20",
+   "alerta": null
+  },
+  {
+   "versao": "6.49.7",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.49.6",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.49.5",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.49.4",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.49.3",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.49.2",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.49.1",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.49",
+   "linha": "6",
+   "canal": "stable",
+   "data": "2021-10-06",
+   "alerta": null
+  },
+  {
+   "versao": "6.49beta22",
+   "linha": "6",
+   "canal": "testing",
+   "data": "2021-03-08",
+   "alerta": null
+  },
+  {
+   "versao": "6.48.7",
+   "linha": "6",
+   "canal": null,
+   "data": "2023-05-23",
+   "alerta": null
+  },
+  {
+   "versao": "6.48.6",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.48.5",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.48.4",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.48.3",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.48.2",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.48.1",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.48",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.10",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.9",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.8",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.7",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.6",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.5",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.4",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.3",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.2",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47.1",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.47",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.46.8",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.46.7",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.46.6",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.45.9",
+   "linha": "6",
+   "canal": null,
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.45.8",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.44.5",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.43.13",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null
+  },
+  {
+   "versao": "6.42.9",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.40.6",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.39.3",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.38.7",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.37.4",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.34.5",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.32.3",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.30.1",
+   "linha": "6",
+   "canal": "long-term",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.0",
+   "linha": "6",
+   "canal": "stable",
+   "data": null,
+   "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet.",
+   "link_confirmado": true
+  }
+ ]
+}
