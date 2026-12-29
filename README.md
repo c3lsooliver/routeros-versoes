@@ -13,7 +13,9 @@ Procurando uma versão específica do RouterOS para upgrade, downgrade ou recupe
 
 ## Página de busca
 
-A forma mais fácil de usar o índice é a página de busca (arquivo `index.html` deste repositório): digite a versão, escolha a arquitetura do seu equipamento e baixe o pacote certo, já com o nome de arquivo correto para cada linha. Em breve também em **nocbrasil.net.br/routeros**.
+A forma mais fácil de usar o índice é a página de busca: digite a versão, escolha a arquitetura do seu equipamento e baixe o pacote certo, já com o nome de arquivo correto para cada linha.
+
+**Use agora em [nocbrasil.net.br/routeros](https://nocbrasil.net.br/routeros)** ou em [c3lsooliver.github.io/routeros-versoes](https://c3lsooliver.github.io/routeros-versoes/). A base se atualiza sozinha: um robô confere as fontes oficiais da MikroTik todo dia e publica as versões novas aqui, sem intervenção manual.
 
 ## Quem mantém este projeto
 
