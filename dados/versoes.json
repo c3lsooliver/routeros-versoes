@@ -2614,11 +2614,43 @@
    "alerta": null
   },
   {
+   "versao": "6.44.6",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2019-10-24",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
    "versao": "6.44.5",
    "linha": "6",
    "canal": "long-term",
    "data": null,
    "alerta": null
+  },
+  {
+   "versao": "6.43.16",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2019-05-14",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.43.15",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2019-05-10",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.43.14",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2019-04-02",
+   "alerta": null,
+   "link_confirmado": true
   },
   {
    "versao": "6.43.13",
@@ -2628,10 +2660,50 @@
    "alerta": null
   },
   {
+   "versao": "6.42.12",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2019-02-12",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.42.11",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2018-12-21",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.42.10",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2018-11-14",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
    "versao": "6.42.9",
    "linha": "6",
    "canal": "long-term",
    "data": null,
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.40.9",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2018-08-20",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.40.8",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2018-04-23",
    "alerta": null,
    "link_confirmado": true
   },
@@ -2657,11 +2729,27 @@
    "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
   },
   {
+   "versao": "6.37.5",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2017-03-09",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
    "versao": "6.37.4",
    "linha": "6",
    "canal": "long-term",
    "data": null,
    "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.34.6",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2016-06-06",
+   "alerta": null,
+   "link_confirmado": true
   },
   {
    "versao": "6.34.5",
@@ -2671,11 +2759,35 @@
    "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
   },
   {
+   "versao": "6.32.4",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2016-02-09",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
    "versao": "6.32.3",
    "linha": "6",
    "canal": "long-term",
    "data": null,
    "alerta": "Vulnerável à falha crítica do Winbox (CVE-2018-14847). Não exponha à internet."
+  },
+  {
+   "versao": "6.30.4",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2015-08-25",
+   "alerta": null,
+   "link_confirmado": true
+  },
+  {
+   "versao": "6.30.2",
+   "linha": "6",
+   "canal": "long-term",
+   "data": "2015-07-22",
+   "alerta": null,
+   "link_confirmado": true
   },
   {
    "versao": "6.30.1",

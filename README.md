@@ -2,12 +2,12 @@
 
 ### Um projeto aberto da NOC Brasil Consultoria para a comunidade de redes e provedores
 
-![Versões indexadas](https://img.shields.io/badge/vers%C3%B5es%20indexadas-382-blue)
+![Versões indexadas](https://img.shields.io/badge/vers%C3%B5es%20indexadas-396-blue)
 ![Linhas](https://img.shields.io/badge/linhas-6%20e%207-blue)
 ![Downloads](https://img.shields.io/badge/downloads-100%25%20oficiais%20MikroTik-green)
 ![Idioma](https://img.shields.io/badge/idioma-portugu%C3%AAs-blue)
 
-Procurando uma versão específica do RouterOS para upgrade, downgrade ou recuperação de um equipamento MikroTik? Este índice reúne **382 versões das linhas 6 e 7**, da 7.26rc4 até a 6.0, com canal, data de lançamento, alertas de segurança e o link de download direto dos servidores oficiais da MikroTik.
+Procurando uma versão específica do RouterOS para upgrade, downgrade ou recuperação de um equipamento MikroTik? Este índice reúne **396 versões das linhas 6 e 7**, da 7.26rc4 até a 6.0, com canal, data de lançamento, alertas de segurança e o link de download direto dos servidores oficiais da MikroTik.
 
 **Nenhum arquivo fica hospedado aqui.** O RouterOS é software proprietário da Mikrotīkls SIA e a licença dele não permite redistribuição. O que este projeto faz é organizar o caminho até a fonte oficial, em português e sem enrolação.
 
