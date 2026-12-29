@@ -371,6 +371,20 @@
       });
 
       render();
+
+      // Base viva: tenta carregar dados/versoes.json (atualizado automaticamente);
+      // se falhar, fica a lista embutida nesta página.
+      fetch('dados/versoes.json')
+        .then(function (r) { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
+        .then(function (d) {
+          var lista = (d.versoes || []).map(function (x) {
+            var o = { v: x.versao, l: x.linha, c: x.canal || null, d: x.data || null, a: x.alerta || null };
+            if (x.link_confirmado) o.k = 1;
+            return o;
+          });
+          if (lista.length) { VERSOES = lista; render(); }
+        })
+        .catch(function () { /* mantém a lista embutida */ });
     </script>
   </body>
 </html>
